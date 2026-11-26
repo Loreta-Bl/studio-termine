@@ -1,0 +1,17 @@
+# Të dhënat (klientet, telefonat, llogaritë) – kurrë në GitHub
+*.db
+*.db-journal
+*.sqlite
+
+# Varësitë dhe ndërtimet
+node_modules/
+frontend/dist/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Sekrete dhe sistemi
+.env
+.env.*
+.DS_Store
+.claude/
